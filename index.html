@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>澜港日报 · 港湾现场</title>
+<link rel="stylesheet" href="app/style.css">
+<script defer src="inputs/newsroom.js"></script>
+<script defer src="app/edition.js"></script>
+<script defer src="app/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">跳到报道</a>
+<header class="wrap">
+  <div class="mast">
+    <div class="brand"><svg width="50" height="50" viewBox="0 0 50 50" aria-hidden="true">
+      <rect width="50" height="50" rx="2" fill="#c33721"/>
+      <path d="M7 21 22 6v15zm18 0 9-10v10zM9 24h33l-6 7H16z" fill="#fffaf0"/>
+      <path d="M4 35q5 4 10.5 0t10.5 0 10.5 0T46 35M4 41q5 4 10.5 0t10.5 0 10.5 0T46 41" fill="none" stroke="#fffaf0" stroke-width="2.4"/>
+    </svg><h1>澜港日报<small>LAN GANG DAILY</small></h1></div>
+    <nav aria-label="新闻频道"><button aria-pressed="true">全部</button><button aria-pressed="false">港务</button><button aria-pressed="false">城市</button><button aria-pressed="false">文化</button></nav>
+    <div class="stamp">2026 年 6 月 18 日　星期四<small>虚构港城 · 全部报道均为模拟</small></div>
+  </div>
+  <section class="clock" aria-label="按时间还原版面">
+    <div class="time"><svg viewBox="0 0 24 24" role="presentation"><path d="M3 10a9 9 0 1 1 1 7M3 4v6h6m3-3v5l4 2"/></svg><label for="minute">时光回看</label><output id="clock" for="minute">12:00</output></div>
+    <div class="scrub"><input type="range" min="0" max="180" step="1" value="180" id="minute">
+      <div id="ticks"><button>09:00</button><button>10:00</button><button>11:00</button><button>12:00</button></div>
+    </div>
+    <button id="reset">重置版面 <span aria-hidden="true">↺</span></button>
+  </section>
+</header>
+<main class="wrap" id="content">
+  <div id="edition">
+    <section class="primary" aria-label="频道稿件">
+      <div class="bar"><h2 id="heading">今日头条</h2><span id="total" role="status"></span></div>
+      <div id="lead"><p>正在读取内置稿库。若此提示持续，请检查是否已解压全部文件，并启用 JavaScript。</p></div>
+    </section>
+    <section class="second" aria-label="更多报道"><div class="bar"><h2>更多报道</h2><span>本期精选</span></div><div id="others"></div></section>
+    <aside>
+      <div class="bar"><h2>港湾现场</h2><span class="tag">专题时间轴</span></div>
+      <p class="tip">点选动态，还原当时版面</p>
+      <ol id="events"></ol>
+      <button id="openMap"><img src="inputs/map.svg" alt="澜港示意图"><span>查看港区图 <b aria-hidden="true">↗</b></span></button>
+    </aside>
+  </div>
+</main>
+<footer class="wrap"><b>澜港日报</b><span>模拟新闻专刊　/　所涉地点与事件均属虚构</span></footer>
+<dialog aria-labelledby="dialogTitle">
+  <div class="tools"><span>澜港日报　/　模拟专刊</span><button id="close" autofocus>返回版面　×</button></div>
+  <article id="reader"></article>
+</dialog>
+</body>
+</html>

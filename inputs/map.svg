@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 510" width="1020" height="510" role="img" aria-labelledby="title desc">
+<title id="title">澜港港区示意图</title>
+<desc id="desc">北灯塔位于海湾北侧。渡轮从西栈桥开往东码头，途中经过南仓以北水域。</desc>
+<defs>
+<filter id="paper" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency=".45" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix type="saturate" values="0"/>
+</filter>
+<pattern id="grain" width="164" height="164" patternUnits="userSpaceOnUse"><rect width="164" height="164" filter="url(#paper)"/></pattern>
+
+<pattern id="sea" width="90" height="54" patternUnits="userSpaceOnUse">
+<path fill="none" stroke="#fff9db" opacity=".6" stroke-width="2" d="M8 31q9 7 18 0 9 7 18 0"/>
+</pattern>
+<path id="land" d="M-25-25h1070v560H-25zM205 262L162 290 115 294 92 321 139 338 213 330 267 301 356 338 425 352 555 359 632 373 655 363 687 378 754 336 845 333 879 293 868 239 831 223 757 216 718 167 650 135 605 144 531 169 497 212 455 232 389 251 330 232 298 200 226 172 160 189 144 217 205 236z" fill-rule="evenodd"/>
+<g id="isle"><path fill="#72a97d" d="M0 31L20 0l13 18 17-8 17 21z"/><path fill="#3e7665" d="M0 31L20 0l-4 31zm30 0 20-21-5 21z"/></g>
+<g id="point"><circle r="15" fill="#fff6d6" stroke="#102d3b" stroke-width="4"/><circle r="8" fill="#d44026"/></g>
+<g id="beacon">
+<path fill="#ffedbd" d="M-14 56h28l22 182h-72z"/>
+<path fill="#d44026" d="M-15 64h30l5 43h-40zm-10 84h50l6 49h-62z"/>
+<path fill="#102d3b" d="M-14 56H0q-15 59-9 182h-27z" opacity=".38"/>
+<path fill="#102d3b" d="M-34 238h68v-18h-68zM-28 49h56v7l-13 9h-30l-13-9zM-17 48V22h-6L-4 6l4-19L4 6l19 16h-6v26zM-3 78h6v14h-6zm0 44h6v14h-6zm0 49h6v14h-6zm-5 49v-13a5 5 0 0 1 10 0v13z"/>
+<path fill="#ffbd48" d="M-12 26h5v18h-5zm9 0H8v18H-3z"/>
+<path d="M-26 49V37h52v12m-48-7h44" stroke="#102d3b" stroke-width="2" fill="none"/>
+</g>
+</defs>
+
+<path fill="#8bcac6" d="M0 0h1020v510H0z"/>
+<path fill="url(#sea)" d="M0 0h1020v510H0z"/>
+<use href="#land" stroke="#c6e1c8" stroke-width="34"/>
+<use href="#land" fill="#f5e4b9" stroke="#306577" stroke-width="4"/>
+<path stroke="#fff9df" stroke-width="12" fill="none" d="M-30 344l143 4 26 18 74-7 58-30 86 49 53 10 159 6 118 18 112-44 71-1 155-45M-15 184L77 175 136 159 221 137 302 160 371 215 445 195 526 127 602 110 650 97 722 126 784 181 864 183 971 159 1035 148M112 80l23 76L56 222 52 349M908 60L912 349 866 507M277 338L258 510M785 372L824 509"/>
+<g fill="#af8552">
+<path d="M72 268h30v19H72zm10-73h43v36H82zm-10 99h23v15H72zm853-19h48v24h-48zm-47 38h27v33h-27zm96-80h21v32h-21z"/>
+</g>
+<use href="#isle" x="112" y="53"/><use href="#isle" x="177" y="67"/><use href="#isle" x="777" y="64"/>
+<use href="#isle" x="235" y="437"/><use href="#isle" x="736" y="429"/>
+<path fill="#102d3b" d="M89 246h190v21H89zm151-24h16v68h-16zm535 20h175v25H775zm15-36h16v98h-16z"/>
+<path d="M253 253Q546 378 797 253" fill="none" stroke="#fff6d6" stroke-width="13"/>
+<path d="M253 253Q546 378 797 253" fill="none" stroke="#bb391f" stroke-width="7" stroke-dasharray="18 12"/>
+<use href="#point" x="249" y="254"/><use href="#point" x="798" y="254"/>
+<path fill="#b12e18" d="M680 273l36 4-27 22z"/>
+<use href="#beacon" transform="translate(379 77) scale(.56)"/>
+<path fill="#102d3b" d="M404 447v-42l32-19 26 17 27-17 28 17v44z"/>
+<path fill="#cf4725" d="M395 407l41-30 27 20 25-20 39 30z"/>
+<path fill="#ffe6a7" d="M419 420h19v27h-19zm25 0h19v27h-19zm27 0h29v21h-29z"/>
+<g transform="translate(516 297)" fill="#102d3b">
+<path d="M-51 0h102L34 21h-65z"/>
+<path fill="#fff4d0" stroke="#102d3b" stroke-width="4" d="M-33 0v-19h19v-15h32v15h12l8 19z"/>
+<path fill="#d44026" d="M-16-42H4v14h-20z"/>
+</g>
+<g fill="#102d3b" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="700" font-size="41" stroke="#fff5d0" stroke-width="9" stroke-linejoin="round" paint-order="stroke">
+<text x="419" y="82">北灯塔</text>
+<text x="67" y="232">西栈桥</text>
+<text x="812" y="229">东码头</text>
+<text x="536" y="443">南仓</text>
+</g>
+<g transform="translate(939 85)">
+<circle r="32" fill="#fcf5d8" stroke="#143846" stroke-width="3"/>
+<path fill="#143846" d="M0-44l9 36 32 8-32 8-9 36-9-36-32-8 32-8z"/>
+<path fill="#d44026" d="M0-44L9 0H-9z"/>
+</g>
+<path fill="url(#grain)" opacity=".28" style="mix-blend-mode:overlay" d="M0 0h1020v600H0z"/>
+</svg>

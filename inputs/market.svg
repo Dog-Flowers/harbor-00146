@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 600" width="1020" height="600" role="img" aria-labelledby="title desc">
+<title id="title">南仓的周末市集</title>
+<desc id="desc">红砖老仓前挂着彩旗，红白相间的棚子下陈列着水果和鲜花，顾客在摊前驻足。</desc>
+<defs>
+<filter id="paper" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency=".45" numOctaves="3" stitchTiles="stitch"/>
+<feColorMatrix type="saturate" values="0"/>
+</filter>
+<pattern id="grain" width="164" height="164" patternUnits="userSpaceOnUse"><rect width="164" height="164" filter="url(#paper)"/></pattern>
+
+<path id="gull" d="M0 0Q17-5 31 9Q43-9 64-12Q42-2 32 17Q19 5 0 0" fill="#102d3b"/>
+<pattern id="brick" width="70" height="32" patternUnits="userSpaceOnUse">
+<path d="M0 0h70M0 16h70M23 0v16m32 0v16" fill="none" stroke="#ffe4a5" stroke-width="2" opacity=".29"/>
+</pattern>
+<g id="arch">
+<path d="M0 137V53a51 51 0 0 1 102 0v84z" fill="#143c49" stroke="#ffcb82" stroke-width="10"/>
+<path d="M5 57h92M5 87h92M51 3v134M20 18l31 39 31-39M25 57v80m52-80v80" stroke="#bf7451" stroke-width="6"/>
+</g>
+<g id="stripe">
+<path fill="#fff0c5" d="M0 0h108l-72 123v14q-27 28-54 0-27 28-54 0v-14z"/>
+<path fill="#db3926" d="M0 0h54l-72 123v14q-27 28-54 0v-14z"/>
+<path fill="#6d2921" opacity=".33" d="M-72 123H36v14q-27 28-54 0-27 28-54 0z"/>
+</g>
+<g id="fruit">
+<circle fill="#f7a631" r="19"/><circle fill="#ffde68" r="5" cx="-7" cy="-7"/>
+<path fill="#247365" d="M1-13q-5-22 19-21Q18-14 1-13"/>
+</g>
+<g id="tray">
+<path fill="#173747" d="M0 4h181l-21 98H11z"/>
+<use href="#fruit" x="18" y="16"/><use href="#fruit" x="62" y="13"/><use href="#fruit" x="105" y="14"/><use href="#fruit" x="147" y="14"/>
+<use href="#fruit" x="40" y="40"/><use href="#fruit" x="85" y="41"/><use href="#fruit" x="131" y="39"/>
+<path fill="#bc6236" d="M0 46h180v69H0z"/><path fill="#f7b358" d="M-5 45h190v13H-5zM0 77h180v6H0z"/>
+</g>
+<g id="flags">
+<path d="M0 0Q244 141 540 0" stroke="#102d3b" stroke-width="4" fill="none"/>
+<path fill="#da3826" d="M30 16l59 26-51 49zm251 54 61-5-23 71z"/>
+<path fill="#ffbf3b" d="M113 49l60 15-46 61zm253 12 64-19-18 76z"/>
+<path fill="#fff4d4" d="M195 66l65 5-37 60zm259-32 62-23-2 71z"/>
+</g>
+</defs>
+
+<path fill="#80c7c8" d="M0 0h1020v600H0z"/>
+<circle fill="#ffdd82" cx="750" cy="139" r="83"/>
+<path fill="#fff2ce" d="M517 190q82-26 133-16 32-27 96 6l76-4q24-60 101-29 27-32 97-20v82z"/>
+<use href="#gull" x="821" y="114"/>
+<path fill="#388493" d="M0 358l592-62 158-61 45 15 78-29 57 19 90-26v238H0z"/>
+<path fill="#115065" d="M620 345l155-28 92 4 65-24 88-12v73H620z"/>
+<path fill="#ffe6ac" d="M599 376h391l-177 11zM0 431h1020v169H0z"/>
+<path fill="#ba5131" d="M0 144L280 30l257 146v310H0z"/>
+<path fill="url(#brick)" d="M0 144L280 30l257 146v310H0z"/>
+<path fill="#813825" d="M537 176l136 54v243H537z"/>
+<path fill="#143746" d="M281 24l167 37 235 161v22l-146-47-260-138L0 173v-27z"/>
+<path fill="#ffbf6f" d="M0 172L280 53l257 138v14L280 70 0 187z"/>
+<circle cx="275" cy="130" r="36" fill="#102d3b" stroke="#ffce7e" stroke-width="10"/>
+<path stroke="#bc6339" stroke-width="6" d="M275 97v67m-34-34h68"/>
+<use href="#arch" x="29" y="200"/><use href="#arch" x="220" y="200"/><use href="#arch" x="402" y="200"/>
+<path fill="#102d3b" d="M0 319h539v181H0zM81 499l533-4 286 105H0z"/>
+<use href="#flags" transform="translate(453 17) rotate(4)"/>
+<use href="#flags" transform="translate(-81 16) scale(1 .8)"/>
+<g transform="translate(829 290) scale(.57)">
+<path fill="#102d3b" d="M-62 135h11v221h-11zm285 0h12v222h-12zM-70 262h318v118H-70z"/>
+<use href="#stripe"/><use href="#stripe" x="108"/><use href="#stripe" x="216"/>
+<use href="#tray" x="-57" y="232"/>
+</g>
+<path fill="#6e3925" d="M22 285h15v281H22zm569-16h15v274h-15z"/>
+<path fill="#8c3520" d="M596 216h47l69 137H576z"/>
+<g transform="translate(81 216)">
+<use href="#stripe"/><use href="#stripe" x="108"/><use href="#stripe" x="216"/><use href="#stripe" x="324"/><use href="#stripe" x="432"/><use href="#stripe" x="540"/>
+</g>
+<path fill="#ffab43" d="M0 498h616v102H0z"/>
+<use href="#tray" x="21" y="456"/><use href="#tray" x="227" y="456"/><use href="#tray" x="431" y="456"/>
+<path fill="#226d69" d="M393 510q-33-17-36-64 31 5 34 31-9-50 21-75 8 37-7 78 19-38 55-35-19 48-51 65z"/>
+<path fill="#95b559" d="M341 488q-18-42-3-84 30 33 21 83zm95-7q23-63 56-65-9 40-56 65z"/>
+<g fill="#ef5632"><circle cx="394" cy="422" r="19"/><circle cx="433" cy="436" r="21"/><circle cx="364" cy="449" r="17"/></g>
+<path fill="#f8db9a" d="M359 495h96l-14 84h-72z"/>
+<path fill="#102d3b" d="M0 579h617v21H0z"/>
+<path fill="#102d3b" d="M632 600l14-136q1-33 49-35-28-8-27-42t35-40q45-3 47 44 1 26-23 35 37 5 41 50l3 124z"/>
+<path fill="#e7a04d" d="M651 459l32-22q58 43 67 163H643z"/>
+<path fill="#ffe1a5" d="M719 384h-109q14-14 40-16 4-48 48-46 45 3 46 51l25 11zm-46 64 16-7q35 58 22 159h-20z"/>
+<path fill="#d44026" d="M650 370l4-14h88l3 14z"/>
+<path fill="#123f4b" d="M808 600l15-89q6-46 53-46-20-12-22-39 1-31 33-37 53-5 51 34 0 29-21 42 60 3 71 135z"/>
+<path fill="#e3492c" d="M844 415l13-19q14-30 63-14l21 31z"/>
+<path fill="#fff0bb" d="M835 488l17-13 111 44-19 14z"/>
+<path fill="url(#grain)" opacity=".28" style="mix-blend-mode:overlay" d="M0 0h1020v600H0z"/>
+</svg>

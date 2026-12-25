@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1030">
+<title>澜港日报两档版面设计图</title>
+<desc>左侧是桌面三栏网格，右侧是手机单栏。两者采用相同的版面状态。</desc>
+<rect width="1480" height="1030" fill="#e2e7e3"/>
+<g fill="#102c38" font-family="sans-serif" font-size="20">
+<text x="44" y="55" font-weight="bold">01　宽屏 1366 px　/　12 栏报刊网格</text>
+<text x="1100" y="55" font-weight="bold">02　手机 390 px</text>
+<path fill="#fcfaf4" d="M40 85h1010v826H40zM1100 85h336v880h-336z"/>
+<path stroke="#102c38" stroke-width="6" d="M40 85H1050M1100 85h336"/>
+<path fill="#b32f1c" d="M78 116h42v42H78zM1119 109h25v25h-25z"/>
+<text x="135" y="150" font-size="34" font-weight="bold">澜港日报</text>
+<text x="400" y="145">全部　港务　城市　文化</text>
+<text x="839" y="145" font-size="16">日期 / 模拟声明</text>
+<path stroke="#102c38" stroke-width="2" d="M78 180H1012M78 292H511M548 292H772M813 292h199M1119 191h298M1119 305h298M1119 690h298"/>
+<text x="80" y="225">时光回看</text><text x="185" y="225" fill="#b32f1c">12:00</text>
+<text x="919" y="225">重置</text>
+<path stroke="#b32f1c" stroke-width="4" d="M288 216h570M1119 248h298"/>
+<circle cx="858" cy="216" r="8" fill="#b32f1c"/><circle cx="1417" cy="248" r="7" fill="#b32f1c"/>
+<text x="78" y="280">今日头条　　　　　　　　　总数</text><text x="548" y="280">更多报道</text><text x="813" y="280">港湾现场</text>
+<path stroke="#96a4a2" d="M529 255v602M792 255v602M830 322v340"/>
+<path fill="#acc7c5" d="M78 312H511V567H78zM548 312H772V444H548zM813 714h199v100H813zM1119 326h298v175h-298zM1119 706h298v175h-298z"/>
+<text x="207" y="448">头图　17 ∶ 10</text><text x="612" y="385">次图</text><text x="882" y="772">示意图</text>
+<text x="78" y="608" fill="#b32f1c">频道 · 时间 · 置顶 / 更正</text>
+<text x="78" y="666" font-family="serif" font-size="34">两行主标题</text>
+<path stroke="#647b80" stroke-width="9" d="M78 709H501 M78 737H425M78 765H340 M548 480H760 M548 501H717 M548 580H746 M548 601H701 M548 680H760 M548 701H718 M548 780H742 M548 801H710 M1119 565h260 M1119 585h220 M1119 612h280 M1119 632h185 M1119 906h248"/>
+<text x="78" y="829" fill="#b32f1c">阅读全文 →</text>
+<path fill="#b32f1c" d="M824 322h12v12h-12zM824 426h12v12h-12zM824 530h12v12h-12zM824 634h12v12h-12z"/>
+<text x="851" y="336">按时点回看</text><text x="851" y="440">撤稿</text><text x="851" y="544">置顶</text><text x="851" y="648">稿件更正</text>
+<text x="1156" y="131" font-weight="bold">澜港日报</text><text x="1340" y="130" font-size="13">模拟专刊</text>
+<text x="1125" y="177" font-size="17">全部　　 港务　　 城市　　 文化</text>
+<text x="1119" y="222" font-size="16">回看　12:00　　　　　　　重置</text>
+<text x="1119" y="291">今日头条</text><text x="1119" y="536" font-size="16" fill="#b32f1c">文字标记 · 发布时间</text>
+<text x="1119" y="676">更多报道</text><text x="1119" y="948" font-size="16">下接专题时间轴与示意图 ↓</text>
+<text x="44" y="960">墨蓝 #102C38　　朱红 #B32F1C　　纸白 #FCFAF4</text>
+<text x="44" y="999" font-size="17">交互注记　/　变更截止时间时保留频道，关闭详情时回到原处。图为布局示意，字号和高度适应内容。</text>
+</g></svg>
