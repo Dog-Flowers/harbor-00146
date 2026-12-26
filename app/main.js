@@ -121,10 +121,36 @@ $('#content').onclick = e => {
     setClock(b.dataset.stamp);
     $('.clock').scrollIntoView({block:'nearest'});
   }
-  if (b.id === 'openMap') openReader('<h2 id="dialogTitle">澜港港区示意图</h2><p>虚构地理 · 非导航用途</p><img src="inputs/map.svg" alt="北灯塔、西栈桥、南仓、东码头及轮渡航线">');
+  if (b.id === 'openMap') {
+    openReader(`<h2 id="dialogTitle">澜港港区示意图</h2><p class="tip">虚构地理 · 非导航用途</p>
+      <div class="mapActions"><button id="mapToggle" aria-controls="mapView">查看全图</button>
+        <span class="tip">左右滑动或用方向键</span></div>
+      <div id="mapView" role="region" aria-label="港区地图" tabindex="0">
+        <img src="inputs/map.svg" alt="北灯塔在海湾北侧，轮渡从西栈桥经南仓以北水域驶向东码头。">
+      </div>`);
+    const map = $('#mapView'), toggle = $('#mapToggle');
+    function center() { map.scrollLeft = (map.scrollWidth - map.clientWidth) / 2; }
+    center();
+    // 仅拦截放大图到达边缘后继续向外的单指横划，避免触发浏览器后退。
+    let start;
+    map.ontouchstart = e => { start = e.touches[0]; };
+    map.ontouchmove = e => {
+      if (!e.cancelable || e.touches.length !== 1 || map.scrollWidth <= map.clientWidth) return;
+      const dx = e.touches[0].clientX - start.clientX;
+      if (Math.abs(dx) <= Math.abs(e.touches[0].clientY - start.clientY)) return;
+      if (dx > 0 ? map.scrollLeft <= 0 : map.scrollLeft >= map.scrollWidth - map.clientWidth - 1) e.preventDefault();
+    };
+    toggle.onclick = () => {
+      const overview = map.classList.toggle('overview');
+      toggle.textContent = overview ? '放大地图' : '查看全图';
+      $('.mapActions span').hidden = overview;
+      center();
+    };
+  }
 };
 $('#close').onclick = () => dialog.close();
 dialog.onclose = () => {
+  if (dialog.open) return;
   $('#reader').replaceChildren();
   previousFocus?.focus({preventScroll:true});
   window.scrollTo(0,scrollYBefore);
